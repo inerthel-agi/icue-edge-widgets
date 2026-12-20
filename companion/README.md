@@ -181,4 +181,4 @@ python ..\scripts\latency-test.py
 
 ## License
 
-MIT. Collection code adapted from `codex-rpc` and `claude-rpc` (MIT, © Inerthel). Claude and OpenAI marks in `web/core.js` come from Simple Icons (CC0); the brands belong to their owners.
+[MIT with the No Claude condition](LICENSE). Collection code adapted from `codex-rpc` and `claude-rpc` (MIT, © Inerthel). Claude and OpenAI marks in `web/core.js` come from Simple Icons (CC0); the brands belong to their owners.

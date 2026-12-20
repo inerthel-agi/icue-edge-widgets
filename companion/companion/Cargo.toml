@@ -3,7 +3,7 @@ name = "icue-edge-companion"
 version = "0.1.9"
 description = "iCUE Edge Companion"
 authors = ["Inerthel"]
-license = "MIT"
+license-file = "../LICENSE"
 edition = "2021"
 
 [build-dependencies]

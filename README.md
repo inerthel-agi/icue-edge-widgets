@@ -130,7 +130,7 @@ The companion has its own settings window; see [companion/README.md](companion/R
 | --- | --- |
 | `widgets/xeneon-edge/`, `widgets/pump/` | Widget sources, one folder each |
 | `shared/` | Runtime, styles and sensor reader linked by the widgets |
-| `companion/` | iCUE Edge Companion (Rust and Tauri), with its own README and MIT license |
+| `companion/` | iCUE Edge Companion (Rust and Tauri), with its own README and [license](companion/LICENSE) |
 | `scripts/`, `tests/` | Packaging script and tests |
 | `dist/icuewidgets/` | Built packages |
 | `docs/` | Screenshots and [mascot credits](docs/CREDITS.md) |
@@ -156,7 +156,7 @@ cd companion\companion; cargo test --lib
 
 ## License
 
-Apache-2.0 for the widgets; see [LICENSE](LICENSE). iCUE Edge Companion in `companion/` is under the MIT license; see [companion/LICENSE](companion/LICENSE). External services and libraries keep their own terms.
+The [widgets](LICENSE) use Apache 2.0 terms and [iCUE Edge Companion](companion/LICENSE) uses MIT terms. Both include the mandatory No Claude condition. External services and libraries keep their own terms.
 
 Rig Pet mascots are fan art, credited in [docs/CREDITS.md](docs/CREDITS.md); characters, names and trademarks belong to their owners.
 
